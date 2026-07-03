@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "jp.s12kuma01.emivintage.mixin.mod",
+  "plugin": "jp.s12kuma01.emivintage.ModMixinConfigPlugin",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(MOD)",
+  "client": [
+    "hei.JustEnoughItemsMixin",
+    "hei.HeiConfigOverlayMixin",
+    "hei.RecipesGuiMixin",
+    "hei.ConfigButtonMixin"
+  ],
+  "mixins": [],
+  "server": [],
+  "setSourceFile": true,
+  "minVersion": "0.8.7"
+}

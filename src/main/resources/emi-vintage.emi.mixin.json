@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "dev.emi.emi.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(DEFAULT)",
+  "client": [
+    "accessor.GuiContainerAccessor",
+    "accessor.HandledScreenAccessor",
+    "accessor.ShapedRecipesAccessor",
+    "EmiContainerMixin",
+    "GuiScreenMixin"
+  ],
+  "mixins": [],
+  "server": [],
+  "setSourceFile": true,
+  "minVersion": "0.8.7"
+}

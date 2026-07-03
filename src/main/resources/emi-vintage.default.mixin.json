@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "jp.s12kuma01.emivintage.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "target": "@env(DEFAULT)",
+  "client": [
+    "MinecraftMixin"
+  ],
+  "mixins": [
+    "ItemStackMixin",
+    "ItemBlockMixin",
+    "PotionEffectMixin"
+  ],
+  "server": [],
+  "setSourceFile": true,
+  "minVersion": "0.8.7"
+}
